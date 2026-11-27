@@ -14,7 +14,7 @@ Then I taught myself AI by building with it. I'm not a trained software engineer
 |---|---|
 | **[AnalogQuant](https://analogquant.com)** | Options and derivatives analytics, strategy scanners and a paper-trading desk, running 24/7 in the cloud |
 | **Revenue Tree** | Maps who a public company makes its money from and pays its money to, up to 3 levels deep, with every link sourced from SEC filings |
-| **Options Clear Pool** | Turns trade instructions written in plain English into checked clearing and allocation tickets (prototype on a simulated exchange connection) |
+| **[Options Clear Pool](https://tops.analogarcade.net)** | Post-trade options clearing desk: type a fill, pick the OCC clearing firm, allocate the contra legs, send to a TOPS mock. **Live demo, runs in your browser** |
 | **Block TCA** | Research on the cost of large block and founder-share sales and cheaper ways to execute them |
 
 ## Apps and sites
