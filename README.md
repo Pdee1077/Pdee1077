@@ -26,8 +26,9 @@ Then I taught myself AI by building with it. I'm not a trained software engineer
 | **[House Radar](https://analogarcade.net/houseradar/)** | Finds and locates the wireless devices around you |
 | **[House Binder](https://binder.analogarcade.net/)** | Photograph your home equipment and get a filed record of each unit |
 | **[Local Mass Finder](https://church.analogarcade.net/)** | Mass times by location |
-| **[Atlas Kitchen](https://kitchen.analogarcade.net/)** | Kitchen and recipe tool |
-| **[Kept](https://kept.analogarcade.net/)** · **[Card Check](https://cards.analogarcade.net/)** | More from the Analog Arcade lineup |
+| **[Atlas Kitchen](https://kitchen.analogarcade.net/)** | Pick a cuisine and get a full meal plan with grocery prices and a guided cook-along |
+| **[Kept](https://kept.analogarcade.net/)** | Email in an old family photo and get back the story behind it, on a private family page |
+| **[Card Check](https://cards.analogarcade.net/)** | Take 11 guided photos of a trading card and get an AI estimate of its condition |
 
 ## How I work
 
